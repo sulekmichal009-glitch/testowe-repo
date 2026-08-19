@@ -1,0 +1,52 @@
+<!doctype html>
+<html lang="pl">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Kontakt</title>
+  </head>
+  <body>
+    <main>
+      <h1>Skontaktuj się z nami</h1>
+      <p class="intro">
+        Masz pytanie? Wyślij wiadomość, a odpowiemy tak szybko, jak to możliwe.
+      </p>
+
+      <form action="#" method="post">
+        <label for="name">
+          Imię i nazwisko
+          <input
+            id="name"
+            name="name"
+            type="text"
+            autocomplete="name"
+            required
+          />
+        </label>
+
+        <label for="email">
+          Adres e-mail
+          <input
+            id="email"
+            name="email"
+            type="email"
+            autocomplete="email"
+            required
+          />
+        </label>
+
+        <label for="subject">
+          Temat
+          <input id="subject" name="subject" type="text" required />
+        </label>
+
+        <label for="message">
+          Wiadomość
+          <textarea id="message" name="message" required></textarea>
+        </label>
+
+        <button type="submit">Wyślij wiadomość</button>
+      </form>
+    </main>
+  </body>
+</html>
